@@ -30,7 +30,7 @@ When did women's labor force participation change course, and did it happen at t
 - **Tools:** Python (pandas, statsmodels)
 - **Status:** paper in progress; results and dashboard coming December 2026
 
-https://rmzjulieta.github.io/econ5371/ · Paper (coming soon) · Dashboard (coming soon)
+[Code](https://github.com/rmzjulieta/econ5371) · Paper (coming soon) · [Dashboard](https://rmzjulieta.github.io/econ5371/)
 
 ## Education
 
