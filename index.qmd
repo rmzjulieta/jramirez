@@ -23,14 +23,14 @@ I am a graduate student in Economics at The University of Texas at El Paso, spec
 **Structural Breaks in U.S. Women's Labor Force Participation by Age Group**
 *ECON 5371, Time Series Analysis and Forecasting (Fall 2026)*
 
-When did women's labor force participation change course, and did it happen at the same time for every generation? This project tests for structural breaks in the participation rates of seven age groups, using annual Current Population Survey data from 1948 to 2025, and links each break to its historical and policy context.
+When did women's labor force participation change course, and did it happen at the same time for every age group? This project tests for structural breaks in the participation rates of six age groups and the aggregate rate, using annual Current Population Survey data from 1948 to 2025, links each break to its historical and policy context, and asks whether accounting for a break improves forecasts.
 
 - **Data:** U.S. Department of Labor, Women's Bureau (BLS Current Population Survey)
-- **Methods:** structural break tests with known and unknown break dates
-- **Tools:** Python (pandas, statsmodels)
-- **Status:** paper in progress; results and dashboard coming December 2026
+- **Methods:** unit-root tests; Chow, QLR, and Bai–Perron structural break tests; out-of-sample forecast comparison (Diebold–Mariano test)
+- **Tools:** Python (pandas, statsmodels), Quarto
+- **Status:** completed, December 2026
 
-[Code](https://github.com/rmzjulieta/econ5371) · Paper (coming soon) · [Dashboard](https://rmzjulieta.github.io/econ5371/)
+[Paper](https://github.com/rmzjulieta/econ5371/blob/main/paper/Paper_Ramirez_Julieta.pdf) · [Code](https://github.com/rmzjulieta/econ5371) · [Dashboard](https://rmzjulieta.github.io/econ5371/)
 
 ## Education
 

@@ -1,5 +1,28 @@
---- 
-title: "Project" 
+---
+title: "Structural Breaks in U.S. Women's Labor Force Participation by Age Group"
 ---
 
-project description 
+*ECON 5371, Time Series Analysis and Forecasting, The University of Texas at El Paso, Fall 2026*
+
+[Paper (PDF)](https://github.com/rmzjulieta/econ5371/blob/main/paper/Paper_Ramirez_Julieta.pdf) · [Code and data](https://github.com/rmzjulieta/econ5371) · [Interactive dashboard](https://rmzjulieta.github.io/econ5371/)
+
+## Question
+
+The rise of women's labor force participation was one of the most important economic changes of the twentieth century, but it was gradual rather than a single event. This project asks when U.S. women's participation changed course, whether the timing differed by age, and whether accounting for a break improves forecasts.
+
+## Data
+
+Annual averages of the labor force participation rate of U.S. women, 1948–2025, from the U.S. Department of Labor, Women's Bureau (BLS Current Population Survey), for six age groups (16–24, 25–34, 35–44, 45–54, 55–64, and 65+) and the aggregate rate.
+
+## Methods
+
+- Unit-root tests (ADF, KPSS, and Zivot–Andrews): the series are I(1), so breaks are tested in annual changes.
+- Three structural break tests: a Chow test at candidate dates, a QLR test for one break at an unknown date, and a Bai–Perron-type procedure for multiple breaks.
+- Out-of-sample forecasts for 2015–2025: a random walk with drift using the full-sample drift versus the post-break drift, compared with RMSE and the Diebold–Mariano test.
+
+## Main findings
+
+- Six of the seven series show significant structural breaks, and their timing differs by age.
+- Women aged 16–24, 25–34, and 35–44 slow down around 1988–1990, while women aged 45–54 and the aggregate rate flatten around 1998.
+- Earlier accelerations among women aged 25–34 (1965) and 35–44 (1973) are consistent with the timing of expanded access to the pill.
+- Detecting the 1998 break does not significantly improve forecasts of the aggregate rate; the post-break drift's lower RMSE depends almost entirely on the 2020 COVID-19 shock.
